@@ -70,6 +70,26 @@ To prepare for its first winter, the entire site was mulched with cardboard and 
 
 ---
 
+### Recording the First Year of Growth: 2025
+
+## The saplings and seedlings put down roots over the winter and leafed out in the spring. Here’s what that looked like month by month. We used Gemini to make a composite photo from the hourly camera shots.
+
+![](https://thesoilfactory.org/uploads/1may2.jpg)
+
+Each flag shows where a tree or shrub had been planted last fall.
+
+![](https://thesoilfactory.org/uploads/2june-1-1.jpg)
+
+![](https://thesoilfactory.org/uploads/3july1.jpg)
+
+![](https://thesoilfactory.org/uploads/4july26.jpg)
+
+![](https://thesoilfactory.org/uploads/5aug25.jpg)
+
+### On October 19, when we celebrated the miniforest’s first birthday, the dancers were easily visible above the saplings.
+
+![](https://thesoilfactory.org/uploads/miyawaki-birthday-dance.jpg)
+
 **The Earth Symposium: April 23-25, 2026**
 
 “This event presents us with a wonderful opportunity to bring together scholars, artists, and performers from across Cornell, the local community, and beyond who are invested in the environmental arts and humanities,” said Classics  Professor Verity Platt, a creator and organizer of the symposium. “We are excited to celebrate Earth Week by looking to the element of earth itself – celebrating that which nourishes us whilst also exploring the many ways in which it has been handled, understood, or exploited over human history.”  BIOphelia, a solo performance featuring Shakespeare's Ophelia delivering botanical information was followed the next day by a visit to the Miyawaki Forest, which is, itself, a kind of botanical performance art.
