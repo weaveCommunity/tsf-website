@@ -88,7 +88,9 @@ Each flag shows where a tree or shrub had been planted last fall.
 
 Weeds were managed by cutting at the ground level and leaving them on the ground to create mulch, "chop and drop".
 
-### On October 19, when we celebrated the miniforest’s first birthday, the dancers were easily visible above the saplings.  You can also see the corn stalks in the adjacent field.
+### On October 19, when we celebrated the miniforest’s first birthday
+
+The dancers were easily visible above the saplings.  You can also see corn stalks in the adjacent field. The dance concluded with the audience joining hands and circling around the forest.
 
 ![](https://thesoilfactory.org/uploads/miyawaki-birthday-dance.jpg)
 
