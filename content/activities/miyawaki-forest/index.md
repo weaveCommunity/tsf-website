@@ -110,9 +110,7 @@ Each flag shows where a tree or shrub had been planted last fall.
 
 ![](https://thesoilfactory.org/uploads/oct26-large.jpg)
 
-After two years of growth, trees had grown noticeably taller, especially on the left side. We wondered about this.
-
-The miniforest is divided into four sections, each given a different soil amendment on planting day in 2024.
+After two years of growth, trees had grown noticeably taller, especially on the left side, section 4. We wondered about this.  Each of the 4 sections was given a different soil amendment on planting day in 2024.
 
 Section 1, next to Caitlynn, had no amendments.
 
@@ -120,10 +118,12 @@ Section 2, toward the middle, had compost from the Town of Ithaca. 
 
 Section 3, on the left in the back, had compost + biochar.
 
-Section 4, on the left in front, had a living inoculum from Web of Life that was cultured on wood chips and applied around the roots as they were planted. 
+Section 4, on the left in front, had a living inoculum from *Web of Life* cultured on wood chips and applied around the roots as they were planted. 
 
 All the sections have the same mix of species. You can see that trees on the left (section 4) look taller than those in the other sections. We decided to measure the heights of four tree species, chosen because they had been planted from pots and had been grown under similar conditions at White Oak nursery. (Most of the other trees were planted as bare root saplings that had been stored in bundles in soil over the summer.)
 
 The 4 charts below show the heights of each tree sorted by the sections. The bars look about the same, but the numbers show that all four species growing in section 4 were, on average, slightly taller than those growing in the other sections.  However, some individuals of both birch and hackberry in sections 2 and 3 achieved the same height as some in section 4.  Both persimmon and basswood grew taller in section 2 (compost) than in section 3, (compost + biochar). 
 
 Data from this small sample of trees suggests that something about the conditions in section 4 seemed to favor vertical growth. It may have been that lush growth of these plants produced a shadier understory and competition for light  propelled them upward. But we didn’t measure light levels in the understory, it just seemed to be more lush than in the other sections. What other factors might be considered?  We’ll keep track of these questions when the forest wakes up again in spring 2027.
+
+/
