@@ -90,6 +90,8 @@ Each flag shows where a tree or shrub had been planted last fall.
 
 ![](https://thesoilfactory.org/uploads/miyawaki-birthday-dance.jpg)
 
+Photo by Karen Rodriquez
+
 ## The Miniforest was featured in several events at The Soil Factory in 2026
 
 ### The Soil Shroud project features collaborative eco-art between communities of soil  microbes and human artists, organized by ecoartspace for display at Swale House on Governor's Island, NYC.  We dampened and rolled up squares of cotton bed sheet and buried them in each section of the miniforest for a few weeks. Here’s what they looked like when the cloth was dug up and assembled as a contribution to the Soil Shroud, shown below.
@@ -97,6 +99,8 @@ Each flag shows where a tree or shrub had been planted last fall.
 ![](/uploads/20250912shrud.jpg)
 
 ![](/uploads/shroud.jpg)
+
+Photo by Linda Weintraub
 
 ### **To celebrate Earthday 2026 the Soil Factory hosted  *The Matter of Earth*** 
 
@@ -126,4 +130,16 @@ The 4 charts below show the heights of each tree sorted by the sections. The bar
 
 Data from this small sample of trees suggests that something about the conditions in section 4 seemed to favor vertical growth. It may have been that lush growth of these plants produced a shadier understory and competition for light  propelled them upward. But we didn’t measure light levels in the understory, it just seemed to be more lush than in the other sections. What other factors might be considered?  We’ll keep track of these questions when the forest wakes up again in spring 2027.
 
-/
+![](https://thesoilfactory.org/uploads/birch.png)
+
+![](https://thesoilfactory.org/uploads/basswood.png)
+
+![](https://thesoilfactory.org/uploads/hackberry.png)
+
+![](https://thesoilfactory.org/uploads/persimmon.png)
+
+### As the season grew colder and darker, the miniforest was tucked in for the winter.
+
+![](https://thesoilfactory.org/uploads/20261026mulching-1.jpg)
+
+Photo by Karen Rodriguez
