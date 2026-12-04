@@ -98,25 +98,21 @@ Each flag shows where a tree or shrub had been planted last fall.
 
 ![](/uploads/shroud.jpg)
 
-### **Earthday was celebrated with The Earth Symposium: April 23-25, 2026**
+### **To celebrate Earthday 2026 the Soil Factory hosted  *The Matter of Earth*** 
 
-“This event presents us with a wonderful opportunity to bring together scholars, artists, and performers from across Cornell, the local community, and beyond who are invested in the environmental arts and humanities,” said Classics  Professor Verity Platt, a creator and organizer of the symposium. “We are excited to celebrate Earth Week by looking to the element of earth itself – celebrating that which nourishes us whilst also exploring the many ways in which it has been handled, understood, or exploited over human history.”  BIOphelia, a solo performance featuring Shakespeare's Ophelia delivering botanical information was followed the next day by a visit to the Miyawaki  Miniforest, which is, itself, a kind of botanical performance art.
-
-The [script for this tour](https://docs.google.com/document/d/1eXcWxwDBso0KCPnxykJyIYQthMM9odAZ/edit?usp=drive_link&ouid=114497852364559428583&rtpof=true&sd=true) riffs on themes described by Professor Platt:  the Gayogo̱hó:nǫ naming of the trees in their forests, and the superseding Latin genus and species names introduced by Linnaeus in the 18th century, that became the universal scientific nomenclature as the land itself was taken away from the indigenous forest guardians. Stephen Henhawk has returned to his ancestor's homeland bringing back the names of these native trees and recounting stories about them in [The Standing Living Forest](https://www.treesuptompkins.org/the-standing-living-forest) project.
-
-### **To celebrate Earthday, 2026 the Soil Factory hosted *The Matter of Earth*** “This event presents us with a wonderful opportunity to bring together scholars, artists, and performers from across Cornell, the local community, and beyond who are invested in the environmental arts and humanities,” said Classics Professor Verity Platt, a creator and organizer of the symposium.” BIOphelia, featuring Shakespeare’s Ophelia delivering botanical information was followed the next day by a visit to the Miyawaki Forest, which is, itself, a kind of botanical performance art.
+### Classics Professor Verity Platt brought together scholars, artists, and performers from across Cornell and the local community who are invested in the environmental arts and humanities. “We are excited to celebrate Earth Week by looking to the element of earth itself – celebrating that which nourishes us whilst also exploring the many ways in which it has been handled, understood, or exploited over human history.”  BIOphelia, a solo performance featuring Shakespeare's Ophelia delivering botanical information was followed the next day by a visit to the Miyawaki  Miniforest, which is, itself, a kind of botanical performance art.
 
 ![](https://thesoilfactory.org/uploads/earthsymposiumjpg.jpg)
 
 ### The [script for this tour](https://docs.google.com/document/d/1eXcWxwDBso0KCPnxykJyIYQthMM9odAZ/edit?usp=drive_link&ouid=114497852364559428583&rtpof=true&sd=true) riffs on themes described by Professor Platt: the Gayogo̱hó:nǫ naming of the trees in their forests, and the superseding Latin genus and species names introduced by Linnaeus in the 18th century, that became the universal scientific nomenclature, as the land itself was taken away from the indigenous forest guardians. Stephen Henhawk, Gayogo̱hó:nǫ Wolf Clan, returned to his ancestor’s homeland, bringing back the names of these native trees and recounting stories about them in [The Standing Living Forest](https://www.treesuptompkins.org/the-standing-living-forest) project.
 
-### Celebration of the miniforest’s 2nd birthday: measuring and comparing growth in each section of the forest
+## Celebrating the miniforest’s 2nd birthday: measuring and comparing growth in each section of the forest
 
 ![](https://thesoilfactory.org/uploads/oct26-large.jpg)
 
 After two years of growth, trees had grown noticeably taller, especially on the left side. We wondered about this.
 
-The miniforest had been divided into four sections, each given a different soil amendment on planting day in 2024.
+The miniforest is divided into four sections, each given a different soil amendment on planting day in 2024.
 
 Section 1, next to Caitlynn, had no amendments.
 
