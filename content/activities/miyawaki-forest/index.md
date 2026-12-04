@@ -72,7 +72,7 @@ To prepare for its first winter, the entire site was mulched with cardboard and 
 
 ### Recording the First Year of Growth: 2025
 
-## The saplings and seedlings put down roots over the winter and leafed out in the spring. Here’s what that looked like month by month. We used Gemini to make a composite photo from the hourly camera shots.
+The saplings and seedlings put down roots over the winter and leafed out in the spring. Here’s what that looked like month by month. We used Gemini to make a composite photo from the hourly camera shots.
 
 ![](https://thesoilfactory.org/uploads/1may2.jpg)
 
@@ -86,11 +86,11 @@ Each flag shows where a tree or shrub had been planted last fall.
 
 ![](https://thesoilfactory.org/uploads/5aug25.jpg)
 
+Weeds were managed by cutting at the ground level and leaving them on the ground to create mulch, "chop and drop".
+
 ### On October 19, when we celebrated the miniforest’s first birthday, the dancers were easily visible above the saplings.  You can also see the corn stalks in the adjacent field.
 
 ![](https://thesoilfactory.org/uploads/miyawaki-birthday-dance.jpg)
-
-Photo by Karen Rodriquez
 
 ## The Miniforest was featured in several events at The Soil Factory in 2026
 
