@@ -86,11 +86,19 @@ Each flag shows where a tree or shrub had been planted last fall.
 
 ![](https://thesoilfactory.org/uploads/5aug25.jpg)
 
-### On October 19, when we celebrated the miniforest’s first birthday, the dancers were easily visible above the saplings.
+### On October 19, when we celebrated the miniforest’s first birthday, the dancers were easily visible above the saplings.  You can also see the corn stalks in the adjacent field.
 
 ![](https://thesoilfactory.org/uploads/miyawaki-birthday-dance.jpg)
 
-**The Earth Symposium: April 23-25, 2026**
+## The Miniforest was featured in several events at The Soil Factory in 2026
+
+### The Soil Shroud is a collaborative project between communities of microbes and human artists. Squares of cotton bed sheets were dampened, rolled up and buried in each section of the miniforest. Here’s what this looked like when the cloth was dug up and assembled as a contribution to the Soil Shroud, shown below.
+
+![](/uploads/20250912shrud.jpg)
+
+![](/uploads/shroud.jpg)
+
+### **The Earth Symposium: April 23-25, 2026**
 
 “This event presents us with a wonderful opportunity to bring together scholars, artists, and performers from across Cornell, the local community, and beyond who are invested in the environmental arts and humanities,” said Classics  Professor Verity Platt, a creator and organizer of the symposium. “We are excited to celebrate Earth Week by looking to the element of earth itself – celebrating that which nourishes us whilst also exploring the many ways in which it has been handled, understood, or exploited over human history.”  BIOphelia, a solo performance featuring Shakespeare's Ophelia delivering botanical information was followed the next day by a visit to the Miyawaki Forest, which is, itself, a kind of botanical performance art.
 
