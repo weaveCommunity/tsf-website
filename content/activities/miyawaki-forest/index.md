@@ -96,7 +96,7 @@ The dancers were easily visible above the saplings.  You can also see corn stalk
 
 ## The Miniforest was featured in several events at the Soil Factory in 2026
 
-### The Soil Shroud project features collaborative eco-art between communities of soil  microbes and human artists, organized by ecoartspace for display at Swale House on Governor's Island, NYC.  We dampened and rolled up squares of cotton bed sheet and buried them in each section of the miniforest for a few weeks. Here’s what they looked like when the cloth was dug up and assembled as a contribution to the Soil Shroud, shown below.
+The Soil Shroud project features collaborative eco-art between communities of soil  microbes and human artists, organized by ecoartspace for display at Swale House on Governor's Island, NYC.  We dampened and rolled up squares of cotton bed sheet and buried them in each section of the miniforest for a few weeks. Here’s what they looked like when the cloth was dug up and assembled as a contribution to the Soil Shroud, shown below.
 
 ![](/uploads/20250912shrud.jpg)
 
@@ -106,7 +106,7 @@ Photo by Linda Weintraub
 
 ### **To celebrate Earthday 2026 the Soil Factory hosted  *The Matter of Earth*** 
 
-### Classics Professor Verity Platt brought together scholars, artists, and performers from across Cornell and the local community who are invested in the environmental arts and humanities. “We are excited to celebrate Earth Week by looking to the element of earth itself – celebrating that which nourishes us whilst also exploring the many ways in which it has been handled, understood, or exploited over human history.”  BIOphelia, a solo performance featuring Shakespeare's Ophelia delivering botanical information was followed the next day by a visit to the Miyawaki  Miniforest, which is, itself, a kind of botanical performance art.
+Classics Professor Verity Platt brought together scholars, artists, and performers from across Cornell and the local community who are invested in the environmental arts and humanities, *We are excited to celebrate Earth Week by looking to the element of earth itself – celebrating that which nourishes us whilst also exploring the many ways in which it has been handled, understood, or exploited over human history*.  BIOphelia, a solo performance featuring Shakespeare's Ophelia delivering botanical information was followed the next day by a visit to the Miyawaki  Miniforest, which is, itself, a kind of botanical performance art.
 
 ![](https://thesoilfactory.org/uploads/earthsymposiumjpg.jpg)
 
