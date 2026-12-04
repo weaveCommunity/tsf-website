@@ -2,7 +2,7 @@
 thumb = "img/thumbnail.webp"
 title = "Miyawaki Miniforest Growing Up"
 banner = "/uploads/oct26-large.jpg"
-summary = "The Soil Factory's Miyawaki Miniforest was designed by members of Trees Up Tompkins and planted by community volunteers on September 29, 2024. The website documents the growth of the trees, and various community events. Monthly stewardship is scheduled on the afternoon of the Soil Factory's Full Moon Potluck dinners, during the growing season.  You are invited, and no experience is necessary.  Check the Soil Factory Newsletter for details.   "
+summary = "The Soil Factory's Miyawaki Miniforest was designed by members of Trees Up Tompkins and planted by community volunteers on September 29, 2024. This website documents the growth of the trees, and various community events. Monthly stewardship is scheduled on the afternoon of the Soil Factory's Full Moon Potluck dinners, during the growing season.  You are invited, and no experience is necessary.  Check the Soil Factory Newsletter for details.   "
 aliases = [ "/projects/miyawaki-forest" ]
 +++
 {{&lt; jump-links
@@ -11,11 +11,11 @@ aliases = [ "/projects/miyawaki-forest" ]
 
 ### Introduction
 
-The method of creating a fast-growing biodiverse forest of densely-planted native trees and shrubs was pioneered by a Japanese botany professor, Akira Miyawaki in the 1970s. He developed it to heal degraded land around factories, to connect the workers and their bosses to the beauty of nature.  Planting day was a festival when everyone in the corporation dug holes and put the trees they’d grown from seeds into the ground.
+The method of creating a fast-growing biodiverse forest of densely-planted native trees and shrubs was pioneered by the Japanese botany professor, Akira Miyawaki, in the 1970s. He developed it to heal degraded land around factories and to connect the workers and their bosses to the beauty of nature.  Planting day was a festival when everyone in the corporation dug holes and put the trees they’d grown from seeds into the ground.
 
-In 2022 the ecologist, Dr. Hannah Lewis, wrote *Mini-Forest Revolution: Using the Miyawaki Method to Rapidly Rewild the Worl*d, and these tiny forests began to pop up across the USA. The Soil Factory forest is a demo of the technique.  A pocket-forest has multiple benefits. It absorbs stormwater and prevents flooding; it creates an island of cooling and a connection to nature, It is a habitat for pollinators and birds.  What if every elementary school had a mini-forest, like a library of nature? To learn more contact, [Marian Glenn](mailto:marianglenn@gmail.com).
+In 2022 Chelsea Green published *Mini-Forest Revolution: Using the Miyawaki Method to Rapidly Rewild the Worl*d, written by the ecologist Hannah Lewis, and these tiny forests began to pop up across North America.
 
-### Planning and Planting the Miniforest at The Soil Factory - a photo essay
+### Planning and Planting the Miniforest at the Soil Factory - a photo essay
 
 {{&lt; alt-image src="img/blueprint.webp" &gt;}}
 [Trees Up Tompkins](https://www.treesuptompkins.org) took the lead in the design and planting of the Miyawaki Forest in a recently abandoned corn field. We tried 4 different soil treatments. Daniel Meyer designed the placement of trees and shrubs so that each of the 4 sections has a matched set of the 22 native species.  Dimensions are shown in meters.  
@@ -88,13 +88,13 @@ Each flag shows where a tree or shrub had been planted last fall.
 
 Weeds were managed by cutting at the ground level and leaving them on the ground to create mulch, "chop and drop".
 
-### On October 19, when we celebrated the miniforest’s first birthday
+### On October 19, 2025 we celebrated the miniforest’s first birthday, featuring Insitu Dance.
 
-The dancers were easily visible above the saplings.  You can also see corn stalks in the adjacent field. The dance concluded with the audience joining hands and circling around the forest.
+The dancers were easily visible above the saplings.  You can also see corn stalks in the adjacent field. The [dance](https://drive.google.com/file/d/1VW-wXDorT843EhBr2eAXyQIwplVTM7UV/view) concluded with the audience joining hands and circling around the forest.
 
 ![](https://thesoilfactory.org/uploads/miyawaki-birthday-dance.jpg)
 
-## The Miniforest was featured in several events at The Soil Factory in 2026
+## The Miniforest was featured in several events at the Soil Factory in 2026
 
 ### The Soil Shroud project features collaborative eco-art between communities of soil  microbes and human artists, organized by ecoartspace for display at Swale House on Governor's Island, NYC.  We dampened and rolled up squares of cotton bed sheet and buried them in each section of the miniforest for a few weeks. Here’s what they looked like when the cloth was dug up and assembled as a contribution to the Soil Shroud, shown below.
 
