@@ -5,9 +5,6 @@ banner = "/uploads/oct26-large.jpg"
 summary = "The Soil Factory's Miyawaki Miniforest was designed by members of Trees Up Tompkins and planted by community volunteers on September 29, 2024. This website documents the growth of the trees, and various community events. Monthly stewardship is scheduled on the afternoon of the Soil Factory's Full Moon Potluck dinners, during the growing season.  You are invited, and no experience is necessary.  Check the Soil Factory Newsletter for details.   "
 aliases = [ "/projects/miyawaki-forest" ]
 +++
-{{&lt; jump-links
-  one="Summary" one\_id="summary"
-  two="Past Events" two\_id="past-events"&gt;}}
 
 ### Introduction
 
@@ -17,56 +14,56 @@ In 2022 Chelsea Green published *Mini-Forest Revolution: Using the Miyawaki Meth
 
 ### Planning and Planting the Miniforest at the Soil Factory - a photo essay
 
-{{&lt; alt-image src="img/blueprint.webp" &gt;}}
+{{< alt-image src="img/blueprint.webp" >}}
 [Trees Up Tompkins](https://www.treesuptompkins.org) took the lead in the design and planting of the Miyawaki Forest in a recently abandoned corn field. We tried 4 different soil treatments. Daniel Meyer designed the placement of trees and shrubs so that each of the 4 sections has a matched set of the 22 native species.  Dimensions are shown in meters.  
-{{&lt; /alt-image &gt;}}
+{{< /alt-image >}}
 
-{{&lt; alt-image src="img/Picture1.webp" &gt;}}
+{{< alt-image src="img/Picture1.webp" >}}
 **Measuring and Marking the Site**
 Volunteers use measuring tape to mark the dimensions of the future mini forest. The area was then covered with a black plastic tarp through the winter and spring.
-{{&lt; /alt-image &gt;}}
+{{< /alt-image >}}
 
-{{&lt; alt-image src="img/1.webp" &gt;}}
+{{< alt-image src="img/1.webp" >}}
 In the fall, the tarp was rolled back and a protractor was placed in the center of the circle so the placement of the gate and 12 fence posts could be marked along the circumference.
-{{&lt; /alt-image &gt;}}
+{{< /alt-image >}}
 
-{{&lt; alt-image src="img/2.webp" &gt;}}
-The gate and fence posts were installed proir to the planting date, to make it easier for the crowd of volunteers to walk in and out of the future forest to fetch and plant the saplings on planting day.
-{{&lt; /alt-image &gt;}}
+{{< alt-image src="img/2.webp" >}}
+The gate and fence posts were installed prior to the planting date, to make it easier for the crowd of volunteers to walk in and out of the future forest to fetch and plant the saplings on planting day.
+{{< /alt-image >}}
 
-{{&lt; alt-image src="img/Picture2.webp" &gt;}}
+{{< alt-image src="img/Picture2.webp" >}}
 **Planning the Layout**
 With the fence posts installed, and the outline of the fence marked with cardboard, flags labelled with the 22 species to be planted, were placed according to the planting design.
-{{&lt; /alt-image &gt;}}
+{{< /alt-image >}}
 
-{{&lt; alt-image src="img/Picture3.webp" &gt;}}
+{{< alt-image src="img/Picture3.webp" >}}
 **Guiding the Volunteers**
 The planting area is divided into 4 sectors marked with blue tape.
 Volunteers chose a sector and coaches explained the planting method for that team.
-{{&lt; /alt-image &gt;}}
+{{< /alt-image >}}
 
-{{&lt; alt-image src="img/Picture4.webp" &gt;}}
+{{< alt-image src="img/Picture4.webp" >}}
 **A Family Affair**
 Children join the effort, lending a hand to plant sapling trees.
-{{&lt; /alt-image &gt;}}
+{{< /alt-image >}}
 
-{{&lt; alt-image src="img/Picture5.webp" &gt;}}
+{{< alt-image src="img/Picture5.webp" >}}
 **Hands in the Soil**
 Coaches guided volunteers on the planting method. Each team applies a different soil amendment in their section of the circle:  compost from the town of Ithaca, compost+biochar, shown here, compost+biochar+living inoculum, and one sector with no amendment.
-{{&lt; /alt-image &gt;}}
+{{< /alt-image >}}
 
-{{&lt; alt-image src="img/Picture6.webp" &gt;}}
+{{< alt-image src="img/Picture6.webp" >}}
 **Coordinated Planting and Watering**
 Volunteers work together, planting the designated species and carefully watering them with untreated well water.
-{{&lt; /alt-image &gt;}}
+{{< /alt-image >}}
 
-{{&lt; alt-image src="img/thumbnail.webp" &gt;}}
-With 288 trees and shrubs snugly planted, the 8 foot deer fence was rolled out around the posts, and a roll of 4 foot chicken wire was unrolled and  folded in half and fitted around the bottom to prevent underground entry. The fence was stabilized with 2 wires drawn through T-post insulators. One wire was attached near the top of each post and the other near the bottom. We found that 16 gauge aluminum electric fence wire worked well to be tighteneed with a line tightener.
-{{&lt; /alt-image &gt;}}
+{{< alt-image src="img/thumbnail.webp" >}}
+With 288 trees and shrubs snugly planted, the 8 foot deer fence was rolled out around the posts, and a roll of 4 foot chicken wire was unrolled and  folded in half and fitted around the bottom to prevent underground entry. The fence was stabilized with 2 wires drawn through T-post insulators. One wire was attached near the top of each post and the other near the bottom. We found that 16 gauge aluminum electric fence wire worked well to be tightened with a line tightener.
+{{< /alt-image >}}
 
-{{&lt; alt-image src="img/3.webp" &gt;}}
+{{< alt-image src="img/3.webp" >}}
 To prepare for its first winter, the entire site was mulched with cardboard and wood chips.
-{{&lt; /alt-image &gt;}}
+{{< /alt-image >}}
 
 ---
 
