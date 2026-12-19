@@ -41,12 +41,12 @@ content:
       - name: banner
         label: Banner image
         type: image
-        description: "A banner image for your page. Maximum 1320 x 528 resolution."
+        description: "A banner image for your page. Maximum 1320 x 528 resolution. Images not cropped to this size will be distorted to fit."
 
       - name: summary
         label: Summary
         type: text
-        description: "An optional summary to be displayed on the list page."
+        description: "An optional summary to be displayed on the list page. This will be the first 150 characters on the page if not provided."
 
       - name: aliases
         label: Previous page addresses
@@ -88,12 +88,12 @@ content:
       - name: banner
         label: Banner image
         type: image
-        description: "A banner image for your page. Maximum 1320 x 528 resolution."
+        description: "A banner image for your page. Maximum 1320 x 528 resolution. Images not cropped to this size will be distorted to fit."
 
       - name: summary
         label: Summary
         type: text
-        description: "An optional summary to be displayed on the list page."
+        description: "An optional summary to be displayed on the list page. This will be the first 150 characters on the page if not provided."
 
       - name: aliases
         label: Previous page addresses
