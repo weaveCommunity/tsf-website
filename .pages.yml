@@ -4,6 +4,7 @@ media:
   categories: [image]
   extensions: [jpg, jpeg, webp]
   rename: safe
+  maxsize: 200KB
 
 content:
   # Ordinary pages: everything in content except calendar entries.
@@ -61,6 +62,7 @@ content:
         options:
           format: markdown
           switcher: true
+          maxsize: 100KB
 
   - name: test
     label: Test Pages
@@ -104,6 +106,7 @@ content:
         options:
           format: markdown
           switcher: true
+          maxsize: 100KB
 
   - name: calendar
     label: Calendar
@@ -131,16 +134,18 @@ content:
         options:
           time: false
           format: "yyyy-MM-dd"
+        description: "This is the initial date listed in the newsletter for the week. Teh final data will be determined automatically."
 
       - name: link
         label: Event link
         type: string
         required: true
-        description: "Enter the full URL, including https://."
+        description: "This is the link to the full newsletter published to the Newsletter Google Group. Enter the full URL, including https://."
 
       - name: banner
         label: Calender image
         type: image
+        description: "This is the image which will be displayed on the calendar page, next to the summary."
 
       - name: body
         label: Calender text
@@ -148,6 +153,7 @@ content:
         options:
           format: markdown
           switcher: true
+          media: false
 
 settings:
   content:
