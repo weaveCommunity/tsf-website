@@ -52,6 +52,7 @@ content:
         label: Previous page addresses
         type: string
         list: true
+        description: "This is a list of other links that now redirect to this page. This exists to keep dead links alive, don't modify unless you know what you're doing."
 
       - name: body
         label: Page content
@@ -94,11 +95,6 @@ content:
         label: Summary
         type: text
         description: "An optional summary to be displayed on the list page. This will be the first 150 characters on the page if not provided."
-
-      - name: aliases
-        label: Previous page addresses
-        type: string
-        list: true
 
       - name: body
         label: Page content
